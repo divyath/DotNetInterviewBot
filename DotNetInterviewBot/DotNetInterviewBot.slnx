@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="DotNetInterviewBot.Api/DotNetInterviewBot.Api.csproj" />
   <Project Path="DotNetInterviewBot.ConsoleTest/DotNetInterviewBot.ConsoleTest.csproj" />
+  <Project Path="DotNetInterviewBot.Core,/DotNetInterviewBot.Core.csproj" />
 </Solution>
